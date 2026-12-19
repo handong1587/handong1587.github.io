@@ -233,6 +233,12 @@ date: 2015-10-09
 - arxiv: [https://arxiv.org/abs/2205.10536](https://arxiv.org/abs/2205.10536)
 - github: [https://github.com/hunto/DIST_KD](https://github.com/hunto/DIST_KD)
 
+**Knowledge Cascade: Reverse Knowledge Distillation on Nonparametric Multivariate Functional Estimation**
+
+- intro: JMLR 2026
+- paper: [https://jmlr.org/papers/v27/23-0359.html](https://jmlr.org/papers/v27/23-0359.html)
+- github: [https://github.com/LuyangFang/KCas](https://github.com/LuyangFang/KCas)
+
 # Resources
 
 **Awesome Knowledge-Distillation**
