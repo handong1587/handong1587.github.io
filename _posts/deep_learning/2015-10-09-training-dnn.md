@@ -828,6 +828,12 @@ date: 2015-10-09
 - paper: [https://openreview.net/pdf?id=ryQu7f-RZ](https://openreview.net/pdf?id=ryQu7f-RZ)
 - openreview: [https://openreview.net/forum?id=ryQu7f-RZ](https://openreview.net/forum?id=ryQu7f-RZ)
 
+**Symbolic Discovery of Optimization Algorithms (Lion)**
+
+- intro: NeurIPS 2023, Google Research
+- arxiv: [https://arxiv.org/abs/2302.06675](https://arxiv.org/abs/2302.06675)
+- github(TensorFlow): [https://github.com/mingchikuo/tensorflow-lion-optimizer-with-warmup](https://github.com/mingchikuo/tensorflow-lion-optimizer-with-warmup)
+
 # Tensor Methods
 
 **Tensorizing Neural Networks**
